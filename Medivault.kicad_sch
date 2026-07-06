@@ -2,8 +2,15 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 806d9c58-5874-45a9-a7a5-6d8b6cd3408e)
+	(uuid "806d9c58-5874-45a9-a7a5-6d8b6cd3408e")
 	(paper "A4")
+	(title_block
+		(title "MediVault – Smart Medication Reminder & Safe Access System")
+		(date "2026-07-05")
+		(rev "version1")
+		(company "chis")
+		(comment 1 "PCB Design Internship Final Project")
+	)
 	(lib_symbols)
 	(sheet_instances
 		(path "/"
