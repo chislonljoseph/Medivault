@@ -1,0 +1,9 @@
+Plotted to 'C:\Users\CHISLON\OneDrive\studies\pcb desiging\Medivault\Medivault-F_Cu.gbr'.
+Plotted to 'C:\Users\CHISLON\OneDrive\studies\pcb desiging\Medivault\Medivault-B_Cu.gbr'.
+Plotted to 'C:\Users\CHISLON\OneDrive\studies\pcb desiging\Medivault\Medivault-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\CHISLON\OneDrive\studies\pcb desiging\Medivault\Medivault-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\CHISLON\OneDrive\studies\pcb desiging\Medivault\Medivault-F_Mask.gbr'.
+Plotted to 'C:\Users\CHISLON\OneDrive\studies\pcb desiging\Medivault\Medivault-B_Mask.gbr'.
+Plotted to 'C:\Users\CHISLON\OneDrive\studies\pcb desiging\Medivault\Medivault-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\CHISLON\OneDrive\studies\pcb desiging\Medivault\Medivault-job.gbrjob'.
+Info: Done.

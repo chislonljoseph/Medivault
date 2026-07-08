@@ -1,0 +1,6 @@
+Placement file: 'C:\Users\CHISLON\OneDrive\studies\pcb desiging\Medivault\Medivault-all.pos'.
+Info: Component count: 36.
+Info: Done.
+Placement file: 'C:\Users\CHISLON\OneDrive\studies\pcb desiging\Medivault\Medivault-all.pos'.
+Info: Component count: 36.
+Info: Done.
