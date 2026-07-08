@@ -1,420 +1,205 @@
-<div align="center">
+<p align="center">
+  <img src="Images/Logo.png" width="220">
+</p>
 
+<h1 align="center">💊 MediVault</h1>
 
+<p align="center">
+<b>Smart Medicine Storage and Reminder System</b><br>
+Custom ESP32-Based PCB designed using KiCad 10
+</p>
 
-<img src="Images/Logo.png" alt="MediVault Logo" width="220"/>
+<p align="center">
 
+![KiCad](https://img.shields.io/badge/KiCad-10-blue)
 
+![ESP32](https://img.shields.io/badge/ESP32-WROOM--32E-red)
 
-\# 🏥 MediVault
+![PCB](https://img.shields.io/badge/PCB-2--Layer-green)
 
+![Status](https://img.shields.io/badge/Status-Hardware%20Completed-brightgreen)
 
+</p>
 
-\### Smart Medicine Storage and Reminder System
+---
 
+# 📖 Overview
 
+MediVault is a custom-designed smart medicine management PCB developed using **KiCad 10**.
 
-\*A custom ESP32-based PCB designed using KiCad\*
+The project provides an intelligent hardware platform capable of storing medicine schedules, monitoring environmental conditions, reminding users through visual and audible alerts, and controlling external mechanisms such as a servo-operated medicine compartment.
 
+The PCB has been designed as a **compact two-layer board** suitable for fabrication and future firmware development.
 
+---
 
-!\[KiCad](https://img.shields.io/badge/KiCad-10-blue)
+# 🎯 Objectives
 
-!\[ESP32](https://img.shields.io/badge/ESP32-WROOM--32E-red)
+- Design a compact and manufacturable PCB
+- Develop a smart medicine reminder platform
+- Integrate sensing and timing peripherals
+- Prepare the board for fabrication
+- Maintain a professional GitHub hardware repository
 
-!\[PCB](https://img.shields.io/badge/PCB-2\_Layer-green)
+---
 
-!\[Status](https://img.shields.io/badge/Status-Hardware\_Completed-brightgreen)
+# ✨ Features
 
+- ESP32-WROOM-32E Microcontroller
+- USB Type-C Power Input
+- DS3231 RTC
+- DHT22 Temperature & Humidity Sensor
+- OLED Display Interface
+- Servo Motor Interface
+- IR Sensor Interface
+- Active Buzzer
+- User Push Buttons
+- Status LEDs
+- Custom Mounting Holes
 
+---
 
-</div>
-
-
-
-\---
-
-
-
-\# 📖 Overview
-
-
-
-\*\*MediVault\*\* is a custom-designed two-layer PCB developed for a smart medicine storage and reminder system.
-
-
-
-The hardware is centered around the \*\*ESP32-WROOM-32E\*\* microcontroller and integrates a Real-Time Clock (RTC), environmental sensing, user interface peripherals, and actuator interfaces to provide a platform for medication reminder and monitoring applications.
-
-
-
-This repository contains the complete KiCad project, custom libraries, manufacturing files, and project documentation.
-
-
-
-\---
-
-
-
-\# 🎯 Project Objectives
-
-
-
-\- Design a compact and manufacturable two-layer PCB.
-
-\- Develop a modular hardware platform for a smart medicine management system.
-
-\- Integrate sensing, timing, display, and actuator interfaces.
-
-\- Prepare the design for PCB fabrication and assembly.
-
-\- Maintain professional documentation and version control using Git and GitHub.
-
-
-
-\---
-
-
-
-\# ✨ Features
-
-
-
-\- ESP32-WROOM-32E Microcontroller
-
-\- USB Type-C Power Input
-
-\- DS3231 Real-Time Clock
-
-\- DHT22 Temperature \& Humidity Sensor
-
-\- OLED Display Interface
-
-\- Servo Motor Interface
-
-\- IR Sensor Interface
-
-\- Buzzer Output
-
-\- Push Button Inputs
-
-\- Status LEDs
-
-\- Four M3 Mounting Holes
-
-\- Two-Layer PCB designed using KiCad
-
-
-
-\---
-
-
-
-\# 🛠 Hardware Overview
-
-
+# 🔧 Hardware Used
 
 | Component | Purpose |
-
-|-----------|---------|
-
+|-----------|----------|
 | ESP32-WROOM-32E | Main Controller |
+| DS3231 RTC | Real-Time Clock |
+| DHT22 | Temperature & Humidity |
+| OLED Display | User Interface |
+| Servo Motor | Medicine Dispensing |
+| IR Sensor | Detection |
+| Buzzer | Reminder Alarm |
+| USB Type-C | Power Supply |
 
-| DS3231 RTC | Timekeeping for medicine reminders |
+---
 
-| DHT22 | Temperature \& humidity monitoring |
-
-| OLED Display | User interface |
-
-| Servo Motor | Medicine compartment actuation |
-
-| IR Sensor | Detection interface |
-
-| Buzzer | Audible reminder alerts |
-
-| Push Buttons | User interaction |
-
-| USB Type-C | Power input |
-
-
-
-\---
-
-
-
-\# 🧠 System Architecture
-
-
-
-```text
-
-&#x20;                   USB Type-C
-
-&#x20;                        │
-
-&#x20;                        ▼
-
-&#x20;              +------------------+
-
-&#x20;              |      ESP32       |
-
-&#x20;              +------------------+
-
-&#x20;                │   │   │   │   │
-
-&#x20;                │   │   │   │   └────► Buzzer
-
-&#x20;                │   │   │   └────────► Servo
-
-&#x20;                │   │   └────────────► OLED Display
-
-&#x20;                │   └────────────────► DHT22
-
-&#x20;                ├────────────────────► DS3231 RTC
-
-&#x20;                └────────────────────► Buttons / IR Sensor
+# 📂 Repository Structure
 
 ```
-
-
-
-\---
-
-
-
-\# 📸 Project Gallery
-
-
-
-\## PCB Layout
-
-
-
-!\[PCB Layout](Images/PCB\_Layout.png)
-
-
-
-\---
-
-
-
-\## 3D Front View
-
-
-
-!\[PCB Front](Images/PCB\_3D\_Front.png)
-
-
-
-\---
-
-
-
-\## 3D Back View
-
-
-
-!\[PCB Back](Images/PCB\_3D\_Back.png)
-
-
-
-\---
-
-
-
-\## Schematic
-
-
-
-!\[Schematic](Images/Schematic.png)
-
-
-
-\---
-
-
-
-\# ✅ Design Verification
-
-
-
-| Verification | Status |
-
-|--------------|--------|
-
-| Electrical Rules Check (ERC) | ✅ Passed |
-
-| Design Rules Check (DRC) | ✅ Passed |
-
-| Copper Fill | ✅ Completed |
-
-| Mounting Holes | ✅ Added |
-
-
-
-\### ERC Report
-
-
-
-!\[ERC](Images/ERC\_Result.png)
-
-
-
-\### DRC Report
-
-
-
-!\[DRC](Images/DRC\_Result.png)
-
-
-
-\---
-
-
-
-\# 📂 Repository Structure
-
-
-
-```text
-
-Medivault/
-
+MediVault
 │
-
-├── Hardware/
-
-│   ├── Medivault.kicad\_pro
-
-│   ├── Medivault.kicad\_sch
-
-│   ├── Medivault.kicad\_pcb
-
-│   ├── fp-lib-table
-
-│   └── sym-lib-table
-
+├── Hardware
+│   ├── MediVault.kicad_pro
+│   ├── MediVault.kicad_sch
+│   └── MediVault.kicad_pcb
 │
-
-├── Libraries/
-
-│   ├── DHT22/
-
-│   └── DS3231SN\_/
-
+├── Libraries
+│   ├── DHT22
+│   └── DS3231SN_
 │
-
-├── Images/
-
+├── Images
+│   ├── Logo.png
+│   ├── Schematic.png
+│   ├── PCB_Layout.png
+│   ├── PCB_3D_Front.png
+│   ├── PCB_3D_Back.png
+│   ├── ERC_Result.png
+│   ├── DRC_Result.png
+│   ├── Top_Copper.png
+│   └── Bottom_Copper.png
 │
-
-├── Production/
-
-│   ├── Gerber/
-
-│   ├── Drill/
-
-│   ├── BOM.csv
-
-│   └── Pick\_and\_Place.pos
-
+├── Production
+│   ├── Gerbers
+│   ├── Drill_File
+│   ├── BOM
+│   └── Pick Place
 │
-
-├── README.md
-
-└── .gitignore
-
+└── README.md
 ```
 
+---
 
+# 🖼 Project Images
 
-\---
+## Schematic
 
+![Schematic](Images/Schematic.png)
 
+---
 
-\# 🏭 Manufacturing Files
+## PCB Layout
 
+![PCB](Images/PCB_Layout.png)
 
+---
 
-The \*\*Production\*\* directory contains all files required for PCB fabrication and assembly.
+## 3D Front View
 
+![Front](Images/PCB_3D_Front.png)
 
+---
 
-\- Gerber Files
+## 3D Back View
 
-\- Drill Files
+![Back](Images/PCB_3D_Back.png)
 
-\- Bill of Materials (BOM)
+---
 
-\- Pick and Place File
+## ERC Result
 
+![ERC](Images/ERC_Result.png)
 
+---
 
-These files are ready for submission to PCB manufacturers such as JLCPCB or PCBWay.
+## DRC Result
 
+![DRC](Images/DRC_Result.png)
 
+---
 
-\---
+## Top Copper
 
+![Top](Images/Top_Copper.png)
 
+---
 
-\# 🚀 Future Improvements
+## Bottom Copper
 
+![Bottom](Images/Bottom_Copper.png)
 
+---
 
-\- ESP32 firmware implementation
+# 🏭 Manufacturing Files
 
-\- Mobile application integration
+The repository includes all files required for PCB fabrication.
 
-\- Wi-Fi notification support
+- Gerber Files
+- Drill Files
+- Bill of Materials (BOM)
+- Pick and Place File
 
-\- Battery backup
+---
 
-\- Compact enclosure design
+# 🛠 Software Used
 
-\- OTA firmware updates
+- KiCad 10
+- Git
+- GitHub
 
+---
 
+# 🚀 Future Improvements
 
-\---
+- Firmware Development
+- Wi-Fi Connectivity
+- Mobile Application
+- Cloud Synchronization
+- Battery Backup
+- Medicine Inventory Management
 
+---
 
+# 👨‍💻 Author
 
-\# 🛠 Software Used
+**Chislon L Joseph**
 
+B.Tech Electronics & Communication Engineering
 
+CUSAT
 
-\- KiCad 10
+Designed using KiCad 10
 
-\- Git
+---
 
-\- GitHub
-
-
-
-\---
-
-
-
-\# 👨‍💻 Author
-
-
-
-\*\*Chislon L Joseph\*\*
-
-
-
-B.Tech Electronics and Communication Engineering
-
-
-
-Cochin University of Science and Technology (CUSAT)
-
-
-
-\---
-
-
-
-\## ⭐ If you found this project interesting, consider giving it a star!
-
+⭐ If you found this project interesting, consider giving the repository a star.
