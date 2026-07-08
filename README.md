@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="Images/Logo.png" width="220">
-</p>
 
-<h1 align="center">💊 MediVault</h1>
+
+<h1 align="center"> MediVault</h1>
 
 <p align="center">
 <b>Smart Medicine Storage and Reminder System</b><br>
@@ -23,7 +21,7 @@ Custom ESP32-Based PCB designed using KiCad 10
 
 ---
 
-# 📖 Overview
+#  Overview
 
 MediVault is a custom-designed smart medicine management PCB developed using **KiCad 10**.
 
@@ -33,7 +31,7 @@ The PCB has been designed as a **compact two-layer board** suitable for fabricat
 
 ---
 
-# 🎯 Objectives
+#  Objectives
 
 - Design a compact and manufacturable PCB
 - Develop a smart medicine reminder platform
@@ -43,7 +41,7 @@ The PCB has been designed as a **compact two-layer board** suitable for fabricat
 
 ---
 
-# ✨ Features
+#  Features
 
 - ESP32-WROOM-32E Microcontroller
 - USB Type-C Power Input
@@ -59,7 +57,7 @@ The PCB has been designed as a **compact two-layer board** suitable for fabricat
 
 ---
 
-# 🔧 Hardware Used
+#  Hardware Used
 
 | Component | Purpose |
 |-----------|----------|
@@ -74,7 +72,7 @@ The PCB has been designed as a **compact two-layer board** suitable for fabricat
 
 ---
 
-# 📂 Repository Structure
+#  Repository Structure
 
 ```
 MediVault
@@ -110,7 +108,7 @@ MediVault
 
 ---
 
-# 🖼 Project Images
+#  Project Images
 
 ## Schematic
 
@@ -160,7 +158,7 @@ MediVault
 
 ---
 
-# 🏭 Manufacturing Files
+#  Manufacturing Files
 
 The repository includes all files required for PCB fabrication.
 
@@ -179,7 +177,7 @@ The repository includes all files required for PCB fabrication.
 
 ---
 
-# 🚀 Future Improvements
+#  Future Improvements
 
 - Firmware Development
 - Wi-Fi Connectivity
@@ -190,7 +188,7 @@ The repository includes all files required for PCB fabrication.
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Chislon L Joseph**
 
@@ -202,4 +200,4 @@ Designed using KiCad 10
 
 ---
 
-⭐ If you found this project interesting, consider giving the repository a star.
+ If you found this project interesting, consider giving the repository a star.
