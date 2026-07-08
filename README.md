@@ -150,7 +150,7 @@ MediVault
 
 ## Top Copper
 
-![Top](Images/Top_Copper.png)
+![Top](Images/TOP_Copper.png)
 
 ---
 
